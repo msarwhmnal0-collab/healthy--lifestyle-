@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>نمط الحياة الصحي | ريم محمد السعايدة</title>
+  <style>
+    :root{--green:#2f765d;--mint:#eaf5ee;--cream:#fbfaf4;--ink:#24352e;--gold:#d9aa55}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.9}
+    header{background:linear-gradient(135deg,#245b49,#5d9a78);color:white;padding:54px 20px 46px;text-align:center}
+    header .tag{display:inline-block;border:1px solid #ffffff80;border-radius:30px;padding:4px 16px;font-size:14px}
+    h1{font-size:clamp(30px,6vw,48px);margin:16px 0 8px}
+    header p{margin:0 auto;max-width:650px;font-size:18px;color:#f1fff5}
+    nav{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;background:white;padding:12px;position:sticky;top:0;box-shadow:0 3px 12px #183d2b12;z-index:2}
+    nav a{color:var(--green);text-decoration:none;padding:7px 13px;border-radius:20px;font-weight:bold}
+    nav a:hover{background:var(--mint)}
+    main{max-width:1000px;margin:32px auto;padding:0 18px}
+    .intro{background:white;border-radius:22px;padding:24px;text-align:center;box-shadow:0 8px 25px #183d2b0d}
+    .intro h2,.section-title{color:var(--green);margin-top:0}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:22px 0}
+    .card{background:white;border-radius:18px;padding:22px;box-shadow:0 7px 22px #183d2b0c;border-top:4px solid var(--gold)}
+    .icon{font-size:32px}
+    .card h3{color:var(--green);margin:8px 0}
+    .note{background:var(--mint);border-right:5px solid var(--green);padding:18px 22px;border-radius:14px;margin:24px 0}
+    .tips{background:white;border-radius:20px;padding:24px}
+    .tips li{padding:5px 0}
+    footer{background:#214d3d;color:white;text-align:center;padding:25px 15px;margin-top:40px}
+    footer p{margin:5px}
+    .credits{color:#e4f4e9;font-size:14px}
+    html{scroll-behavior:smooth}
+  </style>
+</head>
+<body>
+  <header>
+    <span class="tag">مشروع مدرسي توعوي</span>
+    <h1>نمط الحياة الصحي</h1>
+    <p>خطوات بسيطة وعادات يومية تساعدنا على عيش حياة أكثر نشاطًا وتوازنًا.</p>
+  </header>
+
+  <nav>
+    <a href="#about">مقدمة</a>
+    <a href="#food">الغذاء الصحي</a>
+    <a href="#movement">النشاط البدني</a>
+    <a href="#sleep">النوم والراحة</a>
+    <a href="#tips">نصائح</a>
+  </nav>
+
+  <main>
+    <section class="intro" id="about">
+      <h2>ما نمط الحياة الصحي؟</h2>
+      <p>هو مجموعة من العادات اليومية التي تساعد الإنسان على الاهتمام بصحته الجسدية والنفسية، مثل تناول الطعام المتنوع، والحركة بانتظام، والنوم الكافي، وشرب الماء، والمحافظة على النظافة والتوازن في الحياة.</p>
+    </section>
+
+    <h2 class="section-title" style="text-align:center;margin-top:34px">عادات تجعل يومنا أفضل</h2>
+    <section class="cards">
+      <article class="card" id="food">
+        <div class="icon">🥗</div>
+        <h3>الغذاء الصحي</h3>
+        <p>نتناول أطعمة متنوعة مثل الخضروات والفواكه والحبوب ومصادر البروتين، ونحرص على وجبات متوازنة تناسب احتياجات أجسامنا.</p>
+      </article>
+      <article class="card" id="movement">
+        <div class="icon">🚶‍♀️</div>
+        <h3>النشاط البدني</h3>
+        <p>المشي واللعب وركوب الدراجة والرياضة الممتعة تساعد على تنشيط الجسم وتحسين المزاج وتقوية العضلات.</p>
+      </article>
+      <article class="card" id="sleep">
+        <div class="icon">🌙</div>
+        <h3>النوم والراحة</h3>
+        <p>النوم المنتظم يمنح الجسم فرصة للراحة والنمو، ويساعد على التركيز والتعلم خلال اليوم الدراسي.</p>
+      </article>
+      <article class="card">
+        <div class="icon">💧</div>
+        <h3>شرب الماء</h3>
+        <p>شرب الماء بانتظام مهم لمساعدة الجسم على أداء وظائفه، ومن الجيد حمل زجاجة ماء خلال اليوم.</p>
+      </article>
+      <article class="card">
+        <div class="icon">🧼</div>
+        <h3>النظافة الشخصية</h3>
+        <p>غسل اليدين والاستحمام وتنظيف الأسنان والمحافظة على نظافة المكان عادات تحمينا وتساعدنا على الشعور بالانتعاش.</p>
+      </article>
+      <article class="card">
+        <div class="icon">🌼</div>
+        <h3>الصحة النفسية</h3>
+        <p>نخصص وقتًا للراحة والهوايات، ونتحدث مع شخص نثق به عندما نشعر بالضغط أو الحزن.</p>
+      </article>
+    </section>
+
+    <div class="note">
+      <strong>تذكري:</strong> الحياة الصحية لا تعني الحرمان أو اتباع حميات قاسية؛ بل تعني الاعتدال، والتنوع، والاستمرار على عادات مفيدة تناسبنا.
+    </div>
+
+    <section class="tips" id="tips">
+      <h2 class="section-title">نصائح يومية بسيطة</h2>
+      <ul>
+        <li>ابدئي يومك بوجبة فطور متنوعة.</li>
+        <li>اشربي الماء على مدار اليوم.</li>
+        <li>اختاري نشاطًا حركيًا تحبينه.</li>
+        <li>خففي من الجلوس الطويل وخذي فترات استراحة.</li>
+        <li>حافظي على مواعيد نوم منتظمة قدر الإمكان.</li>
+        <li>وازني بين الدراسة والراحة والوقت مع العائلة والأصدقاء.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>إعداد الطالبة: ريم محمد السعايدة</strong></p>
+    <p>إشراف المعلمة: لينا مصاروة</p>
+    <p>مدرسة حرثا الثانوية الشاملة للبنات</p>
+    <p class="credits">معًا نحو حياة صحية وسعيدة 🌿</p>
+  </footer>
+</body>
+</html>
